@@ -15,15 +15,9 @@ published: true
     </figcaption>
 </figure>
 
-A friend shared a YouTube video on WhatsApp. I tapped it, and YouTube opened with the chat right there in the app.
+A friend shared a YouTube video on WhatsApp. I tapped it, and YouTube opened with the chat right there in the app. YouTube dropped direct messages years ago. [Now they're back](https://blog.youtube/news-and-events/youtube-in-app-video-sharing-messaging/). Spotify did the same [in August 2025](https://techcrunch.com/2025/08/26/spotify-launches-a-messages-feature-in-a-bid-to-become-more-social/). A video platform and a music player, both shipping chat within months of each other.
 
-YouTube dropped direct messages years ago. [Now they're back](https://blog.youtube/news-and-events/youtube-in-app-video-sharing-messaging/). Spotify did the same [in August 2025](https://techcrunch.com/2025/08/26/spotify-launches-a-messages-feature-in-a-bid-to-become-more-social/). A video platform and a music player, both shipping chat within months of each other.
-
-Chat is not a weekend project. My bet is that AI is in the development loop now, and that's what changed the speed. I can't see inside their teams, so call it an educated guess.
-
-And honestly, "AI" is a lazy answer. It sounds like an explanation and works like a shrug. Like saying "it's the cloud."
-
-So what is it, actually?
+Chat is not a weekend project. My bet is that AI is in the development loop now, and that's what changed the speed. I can't see inside their teams, so call it an educated guess.And honestly, "AI" is a lazy answer. It sounds like an explanation and works like a shrug. Like saying "it's the cloud." So what is it, actually?
 
 ## What "AI" Actually Is
 
