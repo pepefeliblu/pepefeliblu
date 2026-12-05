@@ -15,13 +15,13 @@ published: true
     </figcaption>
 </figure>
 
-A friend shared a YouTube video on WhatsApp. I tapped it. YouTube opened, but so did the chat with her, right there in the app. The conversation had followed the video. I didn't have to switch back to WhatsApp to reply.
+A friend sends me a YouTube video on WhatsApp. I tap it, and YouTube opens with a chat sitting right there in the app.
 
-That feature [shipped in June 2026](https://blog.youtube/news-and-events/youtube-in-app-video-sharing-messaging/). YouTube removed direct messaging in 2019 and brought it back seven years later, rebuilt around cross-app sharing. And Spotify did something similar: it launched [in-app DMs in August 2025](https://techcrunch.com/2025/08/26/spotify-launches-a-messages-feature-in-a-bid-to-become-more-social/), so you can share a track and have the conversation without leaving the player.
+That's odd. YouTube dropped direct messages years ago, and now it's [bringing them back](https://blog.youtube/news-and-events/youtube-in-app-video-sharing-messaging/). Spotify, a music player, shipped [in-app messaging in August 2025](https://techcrunch.com/2025/08/26/spotify-launches-a-messages-feature-in-a-bid-to-become-more-social/). Two products that have nothing to do with chat both decided, within months of each other, that they needed it.
 
-A video platform and a music player both shipping chat, within months of each other. That's not a coincidence. Chat is not a weekend project. It used to take quarters of planning and a dedicated team. The fact that it's now a sprint tells you something about what has changed in software development. And what changed is AI in the loop.
+My first instinct was that AI is the reason. Chat is not a weekend project, so maybe it only became affordable once AI joined the development loop. I'll be honest, though: that's a hunch, not a finding. Spotify's own executives say AI now writes most of their code, but nobody has said that's why these features exist. Chat inside apps that aren't chat apps is an old idea, and the hard parts are moderation, abuse and scale, which AI doesn't obviously make cheaper.
 
-That's the moment I started thinking seriously about where this is actually going.
+So treat what follows as a way of thinking about AI, not a verdict on YouTube or Spotify.
 
 ## What "AI" Actually Is
 
