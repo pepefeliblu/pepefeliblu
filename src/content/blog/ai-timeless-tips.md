@@ -15,13 +15,15 @@ published: true
     </figcaption>
 </figure>
 
-A friend sends me a YouTube video on WhatsApp. I tap it, and YouTube opens with a chat sitting right there in the app.
+A friend shared a YouTube video on WhatsApp. I tapped it, and YouTube opened with the chat right there in the app.
 
-That's odd. YouTube dropped direct messages years ago, and now it's [bringing them back](https://blog.youtube/news-and-events/youtube-in-app-video-sharing-messaging/). Spotify, a music player, shipped [in-app messaging in August 2025](https://techcrunch.com/2025/08/26/spotify-launches-a-messages-feature-in-a-bid-to-become-more-social/). Two products that have nothing to do with chat both decided, within months of each other, that they needed it.
+YouTube dropped direct messages years ago. [Now they're back](https://blog.youtube/news-and-events/youtube-in-app-video-sharing-messaging/). Spotify did the same [in August 2025](https://techcrunch.com/2025/08/26/spotify-launches-a-messages-feature-in-a-bid-to-become-more-social/). A video platform and a music player, both shipping chat within months of each other.
 
-My first instinct was that AI is the reason. Chat is not a weekend project, so maybe it only became affordable once AI joined the development loop. I'll be honest, though: that's a hunch, not a finding. Spotify's own executives say AI now writes most of their code, but nobody has said that's why these features exist. Chat inside apps that aren't chat apps is an old idea, and the hard parts are moderation, abuse and scale, which AI doesn't obviously make cheaper.
+Chat is not a weekend project. My bet is that AI is in the development loop now, and that's what changed the speed. I can't see inside their teams, so call it an educated guess.
 
-So treat what follows as a way of thinking about AI, not a verdict on YouTube or Spotify.
+And honestly, "AI" is a lazy answer. It sounds like an explanation and works like a shrug. Like saying "it's the cloud."
+
+So what is it, actually?
 
 ## What "AI" Actually Is
 
